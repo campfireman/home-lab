@@ -95,7 +95,7 @@ resource "kubernetes_deployment_v1" "miniflux" {
       spec {
         container {
           name              = "miniflux"
-          image             = "miniflux/miniflux:2.3.5"
+          image             = "miniflux/miniflux:2.3.6"
           image_pull_policy = "IfNotPresent"
 
           port {
