@@ -15,7 +15,7 @@ ha_recorder_db_password: "{{ lookup('community.sops.sops', playbook_dir ~ '/../t
 
 music_assistant_version: "2.10.16"
 
-pihole_version: "2026.09.0"
+pihole_version: "2026.11.0"
 pihole_port: 8080
 pihole_hostname: "zimaboard"
 pihole_timezone: "Europe/Berlin"
