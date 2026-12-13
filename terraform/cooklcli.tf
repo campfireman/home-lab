@@ -87,7 +87,10 @@ resource "kubernetes_deployment_v1" "cookcli_deployment" {
           name              = "server"
           image             = "ghcr.io/cooklang/cookcli:0.42.0"
           image_pull_policy = "Always"
-          args = ["--cors-origin http://cookcli.home.arpa"]
+          env {
+            name  = "COOK_CORS_ORIGIN"
+            value = "http://cookcli.home.arpa"
+          }
           port {
             container_port = local.cookcli_port
           }
