@@ -22,7 +22,7 @@ terraform {
     }
     grafana = {
       source  = "grafana/grafana"
-      version = "4.45.1"
+      version = "5.3.0"
     }
     postgresql = {
       source  = "cyrilgdn/postgresql"
