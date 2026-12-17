@@ -234,7 +234,7 @@ resource "kubernetes_deployment_v1" "miniflux_cloudflared" {
       spec {
         container {
           name  = "cloudflared"
-          image = "cloudflare/cloudflared:2026.12.0"
+          image = "cloudflare/cloudflared:2026.12.2"
 
           args = ["tunnel", "--metrics", "0.0.0.0:2000", "--no-autoupdate", "run", ]
 
