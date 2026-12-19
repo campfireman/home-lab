@@ -85,7 +85,7 @@ resource "kubernetes_deployment_v1" "cookcli_deployment" {
 
         container {
           name              = "server"
-          image             = "ghcr.io/cooklang/cookcli:0.42.0"
+          image             = "ghcr.io/cooklang/cookcli:0.43.1"
           image_pull_policy = "Always"
           env {
             name  = "COOK_CORS_ORIGIN"
